@@ -1,3 +1,4 @@
+#this is a terraform block
 terraform {
   required_providers {
     random = {
