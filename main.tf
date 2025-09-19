@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 terraform {
   required_providers {
     random = {
@@ -16,3 +17,6 @@ resource "random_pet" "example" {
 output "pet_name" {
   value = random_pet.example.id
 }
+=======
+# oops change in main
+>>>>>>> 040f3e9 (wrong branch commit)
